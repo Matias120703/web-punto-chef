@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punto Chef — Cocina de autor en Villarrica</title>
+  <meta name="description" content="Punto Chef. Cocina de autor, fuego vivo y una atmósfera diseñada para los sentidos. Reservá tu mesa en Villarrica.">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo">PUNTO<span>CHEF</span></a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="#inicio" class="nav-link is-active" data-link>Inicio</a></li>
+          <li><a href="#carta" class="nav-link" data-link>Carta</a></li>
+          <li><a href="#galeria" class="nav-link" data-link>Galería</a></li>
+          <li><a href="#resenas" class="nav-link" data-link>Reseñas</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-link>Ubicación</a></li>
+          <li><a href="#contacto" class="nav-link" data-link>Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary btn--sm navbar__cta">Reservar</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__links">
+      <li><a href="#inicio" data-link>Inicio</a></li>
+      <li><a href="#carta" data-link>Carta</a></li>
+      <li><a href="#galeria" data-link>Galería</a></li>
+      <li><a href="#resenas" data-link>Reseñas</a></li>
+      <li><a href="#ubicacion" data-link>Ubicación</a></li>
+      <li><a href="#contacto" data-link>Contacto</a></li>
+    </ul>
+    <a href="#contacto" class="btn btn--primary mobile-menu__cta" data-link>Reservar Mesa</a>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" id="heroMedia">
+        <video class="hero__video" autoplay muted loop playsinline
+               poster="assets/videos/hero-poster.jpg">
+          <source src="assets/videos/hero-reel.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="hero__vignette"></div>
+      </div>
+
+      <div class="hero__content">
+        <span class="hero__eyebrow reveal" style="transition-delay:0.05s">Punto Chef</span>
+        <h1 class="hero__title reveal" style="transition-delay:0.2s">
+          Donde cada noche se convierte<br>en una <span>experiencia</span>.
+        </h1>
+        <p class="hero__desc reveal" style="transition-delay:0.38s">
+          Cocina de autor, fuego vivo y una atmósfera diseñada para los sentidos.
+          Una mesa en Punto Chef no es una reserva, es un ritual.
+        </p>
+
+        <div class="hero__actions reveal" style="transition-delay:0.52s">
+          <a href="#contacto" class="btn btn--primary">Reservar Mesa</a>
+          <a href="#carta" class="btn btn--ghost">Ver Carta</a>
+        </div>
+
+        <div class="hero__meta reveal" style="transition-delay:0.64s">
+          <div class="hero__rating">
+            <span class="hero__stars" aria-hidden="true">★★★★★</span>
+            <span class="hero__rating-value">4.7</span>
+          </div>
+          <span class="hero__sep"></span>
+          <span>+441 reseñas</span>
+          <span class="hero__sep"></span>
+          <span>Villarrica</span>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <div class="hero__scroll-track"><div class="hero__scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="experience" id="experiencia">
+      <div class="experience__media reveal-left">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80"
+             alt="Interior de Punto Chef" loading="lazy">
+      </div>
+      <div class="experience__content reveal-right">
+        <span class="section-eyebrow">La Experiencia</span>
+        <h2 class="section-title">Fuego, tiempo<br>y precisión.</h2>
+        <p class="section-text">
+          Cada plato que sale de nuestra cocina nace de una idea simple: lo esencial,
+          hecho con una técnica impecable. Trabajamos con brasas, materia prima de
+          temporada y un servicio pensado para que el tiempo se detenga.
+        </p>
+        <p class="section-text">
+          No buscamos sorprender con artificios. Buscamos que cada bocado tenga
+          carácter, y que cada noche en Punto Chef se recuerde por lo que se sintió,
+          no solo por lo que se comió.
+        </p>
+        <div class="tag-row">
+          <span>Brasas vivas</span>
+          <span class="tag-row__sep"></span>
+          <span>Producto de estación</span>
+          <span class="tag-row__sep"></span>
+          <span>Ritmo pausado</span>
+        </div>
+        <a href="#carta" class="link-underline">Conocer la carta</a>
+      </div>
+    </section>
+
+    <!-- ============ ESPECIALIDADES ============ -->
+    <section class="specialties" id="carta">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Carta</span>
+        <h2 class="section-title">Especialidades</h2>
+      </div>
+
+      <div class="dish reveal">
+        <div class="dish__media">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1400&q=80"
+               alt="Pizza artesanal Punto Chef" loading="lazy">
+        </div>
+        <div class="dish__content">
+          <span class="dish__number">01<span class="dish__number-total">/ 05</span></span>
+          <h3 class="dish__name">Pizza</h3>
+          <p class="dish__desc">Masa de fermentación lenta, horneada a leña, con ingredientes de temporada e ahumados en casa.</p>
+          <span class="dish__price">$ 9.900</span>
+          <a href="#contacto" class="btn btn--outline btn--sm">Reservar Mesa</a>
+        </div>
+      </div>
+
+      <div class="dish dish--reverse reveal">
+        <div class="dish__media">
+          <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=1400&q=80"
+               alt="Tacos de autor Punto Chef" loading="lazy">
+        </div>
+        <div class="dish__content">
+          <span class="dish__number">02<span class="dish__number-total">/ 05</span></span>
+          <h3 class="dish__name">Tacos</h3>
+          <p class="dish__desc">Tortillas hechas a mano, carnes braseadas por horas y salsas frescas preparadas cada día.</p>
+          <span class="dish__price">$ 8.500</span>
+          <a href="#contacto" class="btn btn--outline btn--sm">Reservar Mesa</a>
+        </div>
+      </div>
+
+      <div class="dish reveal">
+        <div class="dish__media">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=80"
+               alt="Hamburguesa premium Punto Chef" loading="lazy">
+        </div>
+        <div class="dish__content">
+          <span class="dish__number">03<span class="dish__number-total">/ 05</span></span>
+          <h3 class="dish__name">Hamburguesas</h3>
+          <p class="dish__desc">Blend de carnes maduradas, pan brioche horneado en casa y un punto de cocción exacto.</p>
+          <span class="dish__price">$ 10.900</span>
+          <a href="#contacto" class="btn btn--outline btn--sm">Reservar Mesa</a>
+        </div>
+      </div>
+
+      <div class="dish dish--reverse reveal">
+        <div class="dish__media">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1400&q=80"
+               alt="Papas rústicas Punto Chef" loading="lazy">
+        </div>
+        <div class="dish__content">
+          <span class="dish__number">04<span class="dish__number-total">/ 05</span></span>
+          <h3 class="dish__name">Papas</h3>
+          <p class="dish__desc">Cocción doble, piel crocante y un toque de hierbas frescas recién cortadas.</p>
+          <span class="dish__price">$ 5.200</span>
+          <a href="#contacto" class="btn btn--outline btn--sm">Reservar Mesa</a>
+        </div>
+      </div>
+
+      <div class="dish reveal">
+        <div class="dish__media">
+          <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=1400&q=80"
+               alt="Cócteles de autor Punto Chef" loading="lazy">
+        </div>
+        <div class="dish__content">
+          <span class="dish__number">05<span class="dish__number-total">/ 05</span></span>
+          <h3 class="dish__name">Bebidas</h3>
+          <p class="dish__desc">Coctelería de autor, destilados de origen y una carta de vinos seleccionada por copa.</p>
+          <span class="dish__price">$ 6.800</span>
+          <a href="#contacto" class="btn btn--outline btn--sm">Reservar Mesa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="gallery-section" id="galeria">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Galería</span>
+        <h2 class="section-title">El lugar, el detalle.</h2>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Interior Punto Chef" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=700&q=80" alt="Plato de autor" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=700&q=80" alt="Ambiente nocturno" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80" alt="Hamburguesa Punto Chef" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=700&q=80" alt="Mesa servida" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Vinos seleccionados" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Mesa para dos" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80" alt="Salón principal" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ AMBIENTE ============ -->
+    <section class="ambiance">
+      <div class="ambiance__media">
+        <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1920&q=80" alt="Ambiente Punto Chef" loading="lazy">
+        <div class="ambiance__overlay"></div>
+      </div>
+      <div class="ambiance__content">
+        <span class="section-eyebrow section-eyebrow--light reveal">Ambiente</span>
+        <h2 class="section-title section-title--light reveal" style="transition-delay:0.08s">Una atmósfera<br>que se siente.</h2>
+        <p class="section-text section-text--light reveal" style="transition-delay:0.16s">
+          Luz cálida, materiales nobles y un ritmo pausado. Diseñamos cada rincón
+          de Punto Chef para que la noche se disfrute sin prisa.
+        </p>
+
+        <div class="stats reveal" style="transition-delay:0.26s">
+          <div class="stat">
+            <span class="stat__number" data-count="441">0</span>
+            <span class="stat__label">Reseñas</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="12">0</span>
+            <span class="stat__label">Años</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="38">0</span>
+            <span class="stat__label">Platos en carta</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="4" data-decimal="7">0</span>
+            <span class="stat__label">Calificación</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEÑAS ============ -->
+    <section class="reviews" id="resenas">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Reseñas</span>
+        <h2 class="section-title">Lo que dicen<br>nuestros huéspedes.</h2>
+      </div>
+
+      <div class="reviews__slider reveal" style="transition-delay:0.1s">
+        <div class="reviews__track" id="reviewsTrack">
+
+          <article class="review-card">
+            <div class="review-card__head">
+              <img src="https://i.pravatar.cc/100?img=12" alt="Camila Rojas" loading="lazy">
+              <div>
+                <h4>Camila Rojas</h4>
+                <span class="review-card__stars">★★★★★</span>
+              </div>
+            </div>
+            <p class="review-card__text">
+              "Una experiencia de principio a fin. El servicio, la ambientación y
+              cada plato estuvieron a la altura de los mejores restaurantes que conozco."
+            </p>
+            <span class="review-card__source">Google Reviews</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__head">
+              <img src="https://i.pravatar.cc/100?img=33" alt="Ignacio Fuentes" loading="lazy">
+              <div>
+                <h4>Ignacio Fuentes</h4>
+                <span class="review-card__stars">★★★★★</span>
+              </div>
+            </div>
+            <p class="review-card__text">
+              "El punto de la carne fue perfecto y la atención impecable.
+              Sin duda el mejor lugar para una cena especial en Villarrica."
+            </p>
+            <span class="review-card__source">Google Reviews</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__head">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Valentina Soto" loading="lazy">
+              <div>
+                <h4>Valentina Soto</h4>
+                <span class="review-card__stars">★★★★★</span>
+              </div>
+            </div>
+            <p class="review-card__text">
+              "Cada detalle está pensado. Desde la música hasta la presentación
+              de los platos. Volveremos sin duda."
+            </p>
+            <span class="review-card__source">Google Reviews</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__head">
+              <img src="https://i.pravatar.cc/100?img=22" alt="Martín Bravo" loading="lazy">
+              <div>
+                <h4>Martín Bravo</h4>
+                <span class="review-card__stars">★★★★★</span>
+              </div>
+            </div>
+            <p class="review-card__text">
+              "Un nivel de cocina que no esperaba encontrar en la zona.
+              La pizza a la leña es simplemente excelente."
+            </p>
+            <span class="review-card__source">Google Reviews</span>
+          </article>
+
+        </div>
+
+        <div class="reviews__controls">
+          <button class="reviews__arrow" id="reviewPrev" aria-label="Reseña anterior">←</button>
+          <div class="reviews__dots" id="reviewDots"></div>
+          <button class="reviews__arrow" id="reviewNext" aria-label="Reseña siguiente">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="location" id="ubicacion">
+      <div class="location__info reveal-left">
+        <span class="section-eyebrow">Ubicación</span>
+        <h2 class="section-title">Te esperamos<br>en Villarrica.</h2>
+
+        <ul class="location__list">
+          <li>
+            <span class="location__label">Dirección</span>
+            <span class="location__value">Blvd. Bicentenario esquina<br>Villarrica 040103<br>Guairá, Paraguay</span>
+          </li>
+          <li>
+            <span class="location__label">Plus Code</span>
+            <span class="location__value">6HG2+8Q, Villarrica</span>
+          </li>
+          <li>
+            <span class="location__label">Horario</span>
+            <span class="location__value">Lunes a Jueves: 18:15 – 00:00<br>Viernes: 18:15 – 00:30<br>Sábado: 18:15 – 00:45<br>Domingo: 18:15 – 00:10</span>
+          </li>
+          <li>
+            <span class="location__label">Teléfono</span>
+            <span class="location__value"><a href="tel:+595974573594">+595 974 573594</a></span>
+          </li>
+          <li>
+            <span class="location__label">WhatsApp</span>
+            <span class="location__value"><a href="https://wa.me/595974573594" target="_blank" rel="noopener">+595 974 573594</a></span>
+          </li>
+        </ul>
+
+        <a href="https://www.google.com/maps/place/Punto+Chef/@-25.7744424,-56.4497751,17z/data=!4m6!3m5!1s0x945ecd160246ab15:0x889892ffcd3d50e7!8m2!3d-25.7742105!4d-56.4480585!16s%2Fg%2F11h4sxb11x" target="_blank" rel="noopener" class="btn btn--primary">Cómo llegar</a>
+      </div>
+
+      <div class="location__map reveal-right">
+        <iframe
+          src="https://www.google.com/maps?q=-25.7742105,-56.4480585&z=17&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa Punto Chef Villarrica">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta-final">
+      <div class="cta-final__media">
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1920&q=80" alt="Mesa Punto Chef" loading="lazy">
+        <div class="cta-final__overlay"></div>
+      </div>
+      <div class="cta-final__content">
+        <span class="section-eyebrow reveal">Punto Chef</span>
+        <h2 class="cta-final__title reveal" style="transition-delay:0.1s">Te esperamos esta noche.</h2>
+        <a href="#contacto" class="btn btn--primary btn--lg reveal" style="transition-delay:0.2s">Reservar Mesa</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacto">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo">PUNTO<span>CHEF</span></a>
+        <p class="footer__tagline">Cocina de autor en Villarrica.</p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Dirección</h5>
+        <p>Camino Internacional Km 2<br>Villarrica, Chile</p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Horario</h5>
+        <p>Martes a Domingo<br>19:00 — 00:30</p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Síguenos</h5>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a>
+          <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a>
+          <a href="#" aria-label="WhatsApp"><img src="assets/icons/whatsapp.svg" alt=""></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 Punto Chef. Todos los derechos reservados.</span>
+      <span>Sitio desarrollado por Somapp</span>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">✕</button>
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lightboxPrev" aria-label="Anterior">←</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox__arrow lightbox__arrow--next" id="lightboxNext" aria-label="Siguiente">→</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
